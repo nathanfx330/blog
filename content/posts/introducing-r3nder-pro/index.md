@@ -14,7 +14,7 @@ That look has become timeless. A cursor blinks. A line appears. A progress bar m
 
 Animating terminal text is simple until you try to make it look like code is actually running. Some lines should fly by. Others need to stay long enough to read. When the machine stops, the pause has to feel like it’s waiting on something.
 
-That’s what I built R3nder to do. **The script is the project.** It holds the text, the timing, and, in R3nder Pro, the video edits.
+That’s what I built R3nder to do. **The script is the project.** My design rule was that every choice about the sequence had to be expressible in the script. R3nder interprets those instructions frame by frame, from a pause in the terminal to a window opening or a cut in the footage. The GUI grew out of that language.
 
 ## From Pygame to Flutter
 
@@ -111,6 +111,8 @@ The script ribbon, the strip above the playback controls, shows how much time ea
 Here, `[SPEED:4]` becomes a control set to four characters per frame. Change the number and R3nder writes it back into the tag. The rest of the script keeps its comments, spacing, and ordering.
 
 {{< figure src="false-green-node-mode.png" alt="False Green in Node Mode, with the SPEED node selected and its four-characters-per-frame setting open." caption="The SPEED tag as an editable control in Node Mode." width="750px" >}}
+
+I made a deliberate exception for photo captions. In R3nder, I click a photo in the contact sheet to edit its caption and credit and choose whether to show the label. Those settings live in a `.r3nder_captions` file alongside the images. When I reuse the folder in another script, the captions and credits are already there. The script still decides where the photo appears and how long it stays on screen.
 
 ## Asset Manager
 
