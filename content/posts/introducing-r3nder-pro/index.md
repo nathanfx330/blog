@@ -114,6 +114,12 @@ Here, `[SPEED:4]` becomes a control set to four characters per frame. Change the
 
 I made a deliberate exception for photo captions. In R3nder, I click a photo in the contact sheet to edit its caption and credit and choose whether to show the label. Those settings live in a `.r3nder_captions` file alongside the images. When I reuse the folder in another script, the captions and credits are already there. The script still decides where the photo appears and how long it stays on screen.
 
+## Portable workspaces
+
+When I first used Maya back in ’07, it puzzled me that a scene could bake an absolute directory path into the file. Take it to another machine and it could still be looking for an asset in a directory that only existed on the first one. I wanted to be able to move a project without pointing it back at every file.
+
+A R3nder workspace is a folder with a place for its images, fonts, sprites, audio, and video. The script is saved separately as a template. When it asks for `video/camera.mp4`, R3nder looks for that path inside the active workspace. I can bring the workspace and template to another machine and open the workspace wherever I put it. I can also spin up a new project by opening a fresh workspace and reusing the template with different assets at the same relative paths. A little structure up front saves a lot of time later.
+
 ## Asset Manager
 
 I open the Asset Manager with **ASSETS** on the main screen. It checks the script against the active workspace and shows which files it found, which are missing, and what’s sitting in the workspace without being used.
