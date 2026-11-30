@@ -18,7 +18,7 @@ That’s what I built R3nder to do. **The script is the project.** It holds the 
 
 ## From Pygame to Flutter
 
-R3nder started as a Pygame prototype. It was a great place to start. I could get a terminal on screen, change the timing, and see what it did to the shot. I eventually ported it to Flutter. The original R3nder repository now holds that earlier Flutter app. R3nder Pro builds on it with a video editor. [R3nder on GitHub](https://github.com/nathanfx330/R3nder)
+R3nder started as a Pygame prototype. It was a great place to start. I could get a terminal on screen, change the timing, and see what it did to the shot. I eventually ported it to Flutter. R3nder Pro builds on that version with a video editor.
 
 I built on work I’d done for Ananogram, an audio visualizer with a name I regret because who remembers how to spell it? Audio visualization is one of those things post-production tends to neglect. After Effects gives you a few more looks than Fusion. I find both slow, and I’m rarely happy with what either gives me.
 
