@@ -106,7 +106,7 @@ Those last two times do a lot of work. You know when you should hear back, and y
 
 ## Node Mode
 
-The script ribbon, the strip above the playback controls, shows how much time each part of the sequence takes. A long hold gets a wide block. Double-click a block and it opens in **Node Mode**, where the tags in the template become forms with input fields.
+The script ribbon, the strip above the playback controls, shows how much time each part of the sequence takes. Its color-coded blocks let me scan the sequence at a glance. A long hold gets a wide block. Double-click a block and it opens in **Node Mode**, where the tags in the template become forms with input fields.
 
 Here, `[SPEED:4]` becomes a control set to four characters per frame. Change the number and R3nder writes it back into the tag. The rest of the script keeps its comments, spacing, and ordering.
 
