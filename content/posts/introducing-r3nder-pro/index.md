@@ -116,7 +116,7 @@ I made a deliberate exception for photo captions. In R3nder, I click a photo in 
 
 ## Portable workspaces
 
-Why bake an absolute directory path into a scene file? That was my reaction when I first used Maya back in ’07. We have a whole operating system to help us organize and link files. If you’ve spent any time moving projects between machines, you know the problem. You bring the files with you, and the scene still looks for them at the old path.
+When I first used Maya back in ’07, baking an absolute directory path into a scene file felt restrictive for a creative program. We had a whole operating system for organizing and linking files. With more experience, I saw what that meant in practice. I could bring all the files to another machine and still have a scene looking for them in the old directory.
 
 A R3nder workspace is a folder with a place for its images, fonts, sprites, audio, and video. The script is saved separately as a template. When it asks for `video/camera.mp4`, R3nder looks for that path inside the active workspace. I can bring the workspace and template to another machine and open the workspace wherever I put it. I can also spin up a new project by opening a fresh workspace and reusing the template with different assets at the same relative paths. A little structure up front saves a lot of time later.
 
