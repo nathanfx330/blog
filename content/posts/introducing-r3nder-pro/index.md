@@ -147,7 +147,7 @@ An `EDIT` is a named video sequence. I can import footage, trim a clip, split it
 [/EDIT]
 ```
 
-The clip named `feed` starts at frame zero of the edit, begins reading the source at frame 120, and runs for 90 project frames at normal speed. When I trim or move the clip in the visual editor, R3nder writes the new timing back into the script.
+The clip named `feed` starts at frame zero of the edit, begins reading the media at source frame 120, and runs for 90 project frames at normal speed. When I trim or move the clip in the visual editor, R3nder writes the new timing back into the script.
 
 `STRUCT` is where I put that sequence into the presentation. Here the terminal types a few lines, opens a window on a simulated desktop, plays the edit inside it, then returns to the terminal and keeps typing.
 
