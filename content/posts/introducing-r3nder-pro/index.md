@@ -96,7 +96,7 @@ The script opens a gallery for the first camera check and another after Mara sen
 
 ### Calling Wren
 
-I made another sequence about a terminal exchange with a space station called Wren. You can see the script on the left and the terminal on the right. The console selects **STAR TRACKER** and shows when the uplink was sent, when an answer is due, and when Wren reaches the horizon.
+I made another sequence about a terminal exchange with a space station called Wren. The recording shows **TEXT** mode, with the script on the left and the terminal preview on the right. The console selects **STAR TRACKER** and shows when the uplink was sent, when an answer is due, and when Wren reaches the horizon.
 
 Those last two times do a lot of work. You know when you should hear back, and you know how much time you have. The terminal can sit there with a blinking cursor and you’re still watching it.
 
@@ -131,6 +131,10 @@ If an asset is missing, I can import it from there into the folder the script ex
 While I was getting real footage to play in R3nder, I made a strange design choice. I decided to build a video editor inside the text editor.
 
 It took a month longer than I wanted. It was fantastic.
+
+Picture the three tabs in the editor screenshots. **TEXT** is where I write the template, **NODES** gives me controls for the same instructions, and **EDIT** opens a timeline for cutting footage. Building that third room felt like making a little Shotcut inside R3nder. It’s a program inside the program, with the cuts written in the same language as the rest of the template.
+
+The EDIT room deserves its own write-up. I’m saving the video demo of that room for that post.
 
 An `EDIT` is a named video sequence. I can import footage, trim a clip, split it at the playhead, move it to a second track, or add a crossfade. Here’s what a simple edit called `camera` looks like in the script.
 
